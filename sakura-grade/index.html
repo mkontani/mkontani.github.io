@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>サクラ診断 — レビューのサクラ傾向を A〜F で診断する Chrome・Safari 拡張</title>
-  <meta name="description" content="Amazon.co.jp の商品ページで、レビューのサクラ傾向を A〜F で診断する Chrome・Safari（Mac）拡張。ログイン中は集中投稿や購入確認なしの多さも検出し、対応端末では端末内AIで文面も解析。データは外部に送信しません。" />
+  <meta name="description" content="Amazon.co.jp の商品ページで、レビューのサクラ傾向を A〜F で診断する Chrome・Safari（Mac）拡張。ログイン中は集中投稿や購入確認なしの多さも検出し、検索結果からもその場で診断。対応端末では端末内AIで文面も解析。データは外部に送信しません。" />
   <link rel="icon" type="image/png" href="/sakura-grade/icon.png" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="サクラ診断 — レビューのサクラ傾向を A〜F で診断" />
-  <meta property="og:description" content="評価分布と投稿の偏りから A〜F でサクラ傾向を診断。気になるレビューの確認や CSV の書き出しも商品ページのまま。端末内AIで文面も解析。Chrome・Safari（Mac）対応、外部送信ゼロ。" />
+  <meta property="og:description" content="評価分布と投稿の偏りから A〜F でサクラ傾向を診断。気になるレビューの確認や CSV の書き出しも商品ページのまま。ログイン中は検索結果からも診断。端末内AIで文面も解析。Chrome・Safari（Mac）対応、外部送信ゼロ。" />
   <meta property="og:url" content="https://mkontani.github.io/sakura-grade/" />
   <meta property="og:image" content="https://mkontani.github.io/sakura-grade/icon.png" />
   <meta name="twitter:card" content="summary" />
@@ -319,7 +319,7 @@
       <div>
         <span class="eyebrow reveal d1"><span class="pulse"></span> Chrome · Safari（Mac） · 端末内で完結</span>
         <h1 class="reveal d2">そのレビュー、<br /><span class="grad">サクラかも？</span></h1>
-        <p class="lede reveal d3">Amazon.co.jp の商品ページで、レビューのサクラ傾向を<strong>A〜F</strong>でひと目で診断。ログイン中は<strong>集中投稿</strong>や<strong>購入確認なし</strong>の多さも検出し、対応端末では<strong>端末内AI</strong>が文面も解析します。</p>
+        <p class="lede reveal d3">Amazon.co.jp の商品ページで、レビューのサクラ傾向を<strong>A〜F</strong>でひと目で診断。ログイン中は<strong>集中投稿</strong>や<strong>購入確認なし</strong>の多さも検出し、<strong>検索結果</strong>からもその場で診断できます。対応端末では<strong>端末内AI</strong>が文面も解析します。</p>
 
         <div class="cta-row reveal d4">
           <a class="btn-store" href="https://chromewebstore.google.com/detail/kjdodbkbkkncabkdgjapbioggmgnielo" target="_blank" rel="noopener" aria-label="Chrome ウェブストアで入手">
@@ -436,6 +436,23 @@
 
         <div class="row">
           <div class="row-text">
+            <span class="tag">ログイン中 · 検索結果</span>
+            <h3>検索結果から、気になる商品をその場で診断</h3>
+            <p>Amazon にログインしていれば、検索結果の各商品の★の横に「サクラ診断」ボタンが出ます。押すと、商品ページを開かずに、画面の右側に商品ページと同じパネルが開きます。</p>
+            <ul class="points">
+              <li><span>診断した商品は、ボタンにグレードが出ます<span class="sub">いくつか押して、候補を見比べられます</span></span></li>
+              <li><span>判定理由・投稿タイムライン・レビューの絞り込み・CSV の書き出し・端末内AIも、商品ページと同じように使えます</span></li>
+              <li><span>読み込むのは押した商品だけ<span class="sub">続けて押したときは、1件ずつ間隔を空けて読み込みます</span></span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="shot fade"><img src="/sakura-grade/screenshots/04-search.webp" width="1056" height="1128" loading="lazy" alt="検索結果の一覧。押した商品のボタンにグレードが出て、画面の右側にその商品の診断のパネルが開いている" /></div>
+            <p class="shot-cap">架空の検索結果と商品で表示した例です</p>
+          </div>
+        </div>
+
+        <div class="row flip">
+          <div class="row-text">
             <span class="tag">対応端末</span>
             <h3>端末内AIが、文面の不自然さと低評価の要点をまとめる</h3>
             <p>パネルを開くと、端末内のAIがレビュー本文を解析し、サクラ度・不自然な点・低評価の要点を表示します。結果はグレードに混ぜず、別の観点として示します。</p>
@@ -471,12 +488,12 @@
         <div class="feat reveal" style="--accent: var(--amber)">
           <div class="ic">🐢</div>
           <h3>Amazon に負担をかけない</h3>
-          <p>レビュー一覧は間隔を空けて順番に読み込み、確認画面が出たらすぐに止めます。ログインしていないと分かるときは読み込みません。</p>
+          <p>レビュー一覧は間隔を空けて順番に読み込み、確認画面が出たらすぐに止めます。検索結果では、押した商品だけを読み込みます。ログインしていないと分かるときは読み込みません。</p>
         </div>
         <div class="feat reveal" style="--accent: var(--sakura)">
           <div class="ic">🧭</div>
           <h3>Chrome と Mac の Safari に</h3>
-          <p>どちらでも、診断・レビューの一覧・CSV の書き出しが使えます。端末内AIは、Chrome は Gemini Nano、Mac は Apple Intelligence を使います。</p>
+          <p>どちらでも、診断・レビューの一覧・CSV の書き出し・検索結果からの診断が使えます。端末内AIは、Chrome は Gemini Nano、Mac は Apple Intelligence を使います。</p>
         </div>
         <div class="feat reveal" style="--accent: var(--plum)">
           <div class="ic">⚖️</div>
